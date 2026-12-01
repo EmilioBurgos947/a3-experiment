@@ -27,9 +27,9 @@ Results come out as text that is easily convertible into a csv file.
 
 # Design Achievements:
 I tried following the original Cleveland-McGill style with the black outlines, no color and using the dot. 
-I tried to make good charts for each type to look the most professional
-You can use the numberkeys, backspace, and enter keys
-The charts all have the same size for every trial so the only thing that changes is the type of chart.
+I tried to make good charts for each type to look the most professional.
+You can use the numberkeys, backspace, and enter keys.
+The charts all have the same size for every trial so the only thing that changes is the type of chart. In other words, the same data can be represented randomly in 3 different visual forms.
 
 <img width="416" height="263" alt="screenshot3" src="https://github.com/user-attachments/assets/2dde4357-bbdb-47dc-84de-756a09a2a1c1" />
 <img width="870" height="505" alt="screenshot2" src="https://github.com/user-attachments/assets/bb0c8a2f-ac20-4a5e-ada7-e3b9aedd51e8" />
