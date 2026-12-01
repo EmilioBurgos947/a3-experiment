@@ -15,6 +15,7 @@ Charts and Hypothesis
 Bar chart: Position on a common scale should be the easiest to judge, I expect the lowest error here
 Stacked bar: The marks don't share a baseline so I do expect more error here than the bar chart
 Pie Chart: Angles are harder to judge than position like in the stacked bar so I expect the highest error here in the pie chart
+
 <img width="416" height="263" alt="screenshot3" src="https://github.com/user-attachments/assets/2dde4357-bbdb-47dc-84de-756a09a2a1c1" />
 <img width="870" height="505" alt="screenshot2" src="https://github.com/user-attachments/assets/bb0c8a2f-ac20-4a5e-ada7-e3b9aedd51e8" />
 <img width="428" height="299" alt="screenshot1" src="https://github.com/user-attachments/assets/a067070b-3828-4296-8332-9a1a2084d70a" />
